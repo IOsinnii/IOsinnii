@@ -23,9 +23,3 @@ Computational & systems biology, multi-omics data science, and reproducible rese
 Building a resumable, reproducible bulk RNA-seq pipeline (`fastp` + `Salmon` against Ensembl GRCm39) for 14 mouse liver libraries (525.5M reads) in the cloud — covering systems bottlenecks, QC, and biological validation.
 
 [![Salmon QC overview across 14 mouse liver libraries](https://iosinnii.github.io/blog-iosinnii/posts/post-cloud-ngs-rps2-salmon/fig1_salmon_qc_holtzy.png)](https://iosinnii.github.io/blog-iosinnii/posts/post-cloud-ngs-rps2-salmon/)
-
-## Links
-
-- **Personal Blog & About**: https://iosinnii.github.io/blog-iosinnii/
-- **Macula Disease Knowledge Base**: https://iosinnii.github.io/my-kb-macula-disease/
-- **PhD Multi-Omics Code & Data**: https://github.com/IOsinnii/phd-multiomics
