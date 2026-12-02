@@ -1,5 +1,3 @@
-# Ivan Osinnii
-
 Computational & systems biology, multi-omics data science, and reproducible research.
 
 ## Latest release
