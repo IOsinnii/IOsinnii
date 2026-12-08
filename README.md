@@ -6,18 +6,18 @@ Computational & systems biology, multi-omics data science, and reproducible rese
 
 <p>
   <a href="https://github.com/IOsinnii/llomics">
-    <img src="https://iosinnii.github.io/blog-iosinnii/posts/post-llomics-jev-pbmc/llomics_python_logo.svg" alt="llomics Python logo" width="140" />
+    <img src="https://iosinnii.github.io/blog/posts/post-llomics-jev-pbmc/llomics_python_logo.svg" alt="llomics Python logo" width="140" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/IOsinnii/llomics">
-    <img src="https://iosinnii.github.io/blog-iosinnii/posts/post-llomics-jev-pbmc/llomics_r_logo.svg" alt="llomics R logo" width="140" />
+    <img src="https://iosinnii.github.io/blog/posts/post-llomics-jev-pbmc/llomics_r_logo.svg" alt="llomics R logo" width="140" />
   </a>
 </p>
 
 ## Latest post
 
-**[Cloud Bulk RNA-seq Preprocessing: 525 Million Reads from FASTQ to Gene Counts on Google Colab](https://iosinnii.github.io/blog-iosinnii/posts/post-cloud-ngs-rps2-salmon/)**
+**[Cloud Bulk RNA-seq Preprocessing: 525 Million Reads from FASTQ to Gene Counts on Google Colab](https://iosinnii.github.io/blog/posts/post-cloud-ngs-rps2-salmon/)**
 
 Building a resumable, reproducible bulk RNA-seq pipeline (`fastp` + `Salmon` against Ensembl GRCm39) for 14 mouse liver libraries (525.5M reads) in the cloud — covering systems bottlenecks, QC, and biological validation.
 
-[![Salmon QC overview across 14 mouse liver libraries](https://iosinnii.github.io/blog-iosinnii/posts/post-cloud-ngs-rps2-salmon/fig1_salmon_qc_holtzy.png)](https://iosinnii.github.io/blog-iosinnii/posts/post-cloud-ngs-rps2-salmon/)
+[![Salmon QC overview across 14 mouse liver libraries](https://iosinnii.github.io/blog/posts/post-cloud-ngs-rps2-salmon/fig1_salmon_qc_holtzy.png)](https://iosinnii.github.io/blog/posts/post-cloud-ngs-rps2-salmon/)
